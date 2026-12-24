@@ -41,11 +41,15 @@ I am pursuing a Bachelor's degree in **Data Science** at the **Lebanese Universi
 | **RivalRadar** | Scheduled competitor monitoring app | In Progress | Private Repo |
 | **Terra Modular (v1)** | Static website (`INFOL3410`) | Completed | [Repository](https://github.com/fatimaalayan/terra-modular) |
 
-<div align="center">
-  <img src="./assets/datapulse-explainable-ai.png" alt="DataPulse Studio Explainable AI" width="88%" />
-  <br />
-  <sub><em>DataPulse Studio — Explainable AI module (global feature importance for Logistic Regression, ROC-AUC 0.698).</em></sub>
-</div>
+```text
+  DataPulse Studio — Architecture Snapshot (Runs Locally in Browser)
+  ------------------------------------------------------------------
+  [ Data ]      Data Hub & Auto-EDA       Profiling, non-destructive cleaning, histograms
+  [ Modeling ]  AutoML Studio             Seeded 80/20 split, train-only preprocessing
+  [ Insight ]   Explainable AI            Global feature importance & local contributions
+  [ Decision ]  What-If & Impact          Real-time simulation & high-risk distribution
+  [ Assistant ] Analytics Copilot         Deterministic, rule-based (no external LLM)
+```
 
 ---
 
