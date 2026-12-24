@@ -3,9 +3,9 @@
 **Data Science Student at Lebanese University**  
 Building and verifying practical data tools — seeking a Data Science or Data Analytics internship.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B1F2A?style=for-the-badge&logo=linkedin&logoColor=F1F5F9)](https://www.linkedin.com/in/fatimaalayan)
-[![Email](https://img.shields.io/badge/Email-123242?style=for-the-badge&logo=gmail&logoColor=F1F5F9)](mailto:alayan.fatimah@gmail.com)
-[![DataPulse Studio](https://img.shields.io/badge/DataPulse_Studio-2A7B88?style=for-the-badge&logo=vercel&logoColor=F1F5F9)](https://datapulse-studio-nu.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1B2541?style=for-the-badge)](https://www.linkedin.com/in/fatimaalayan)
+[![Email](https://img.shields.io/badge/Email-0F5247?style=for-the-badge)](mailto:alayan.fatimah@gmail.com)
+[![DataPulse Studio](https://img.shields.io/badge/DataPulse_Studio-B56A3B?style=for-the-badge)](https://datapulse-studio-nu.vercel.app/)
 
 ---
 
@@ -29,6 +29,7 @@ I apply coursework in statistics, mathematics, relational databases, and program
 | Project | Domain | Status | Links |
 | :--- | :--- | :--- | :--- |
 | **DataPulse Studio** | Browser-based EDA & ML workspace | Completed *(201 tests)* | [Live Demo](https://datapulse-studio-nu.vercel.app/) · Private Repo *(upon request)* |
+| **Tracera** | Root cause analysis API (FastAPI, Pandas, Gemini) | Working Backend API | [Repository](https://github.com/fatimaalayan/tracera) |
 | **Faret El Ahwe** | Offline Arabic party game | 2nd Place Winner | [Play Demo](https://2cf577fa.pinme.dev/) · [Video](https://drive.google.com/file/d/1MVLl7zwWLX67itrP0k2c1AulfEQchBak/view) · [Repo](https://github.com/fatimaalayan/Faret-El-Ahwi) |
 | **Arabic Media Pipeline** | Modular Python Data Science pipeline | Early Stage | [Repository](https://github.com/fatimaalayan/plds-arabic-media-pipeline) |
 | **RivalRadar** | Scheduled competitor monitoring app | In Progress | Private Repo |
@@ -59,9 +60,19 @@ Academic Focus   Statistics 1–3 (Simple & Multiple Linear Regression in R/RStu
                  Linear Algebra · Discrete Mathematics · Calculus
                  SQL / MySQL · Python · Data Structures & OOP
                  ML Fundamentals & Data Leakage Prevention
-
-Core Tools       Python · SQL · MySQL · R (RStudio) · Java · Git & GitHub · VS Code
 ```
+
+### Core Tools
+
+![Python](https://img.shields.io/badge/Python-1B2541?style=flat-square)
+![Pandas](https://img.shields.io/badge/Pandas-0F5247?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-B56A3B?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-1B2541?style=flat-square)
+![R](https://img.shields.io/badge/R-0F5247?style=flat-square)
+![FastAPI](https://img.shields.io/badge/FastAPI-B56A3B?style=flat-square)
+![Java](https://img.shields.io/badge/Java-1B2541?style=flat-square)
+![Git](https://img.shields.io/badge/Git-0F5247?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-B56A3B?style=flat-square)
 
 ---
 
