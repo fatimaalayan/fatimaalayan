@@ -1,22 +1,19 @@
 <div align="center">
 
-<!-- Minimalist Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2A22,100:2E4036&height=180&section=header&text=Fatima%20Alayan&fontSize=46&fontColor=F4F1EA&fontAlignY=42&desc=Data%20Science%20Student%20at%20Lebanese%20University&descAlignY=66&descSize=16&descColor=D4D0C8" width="100%" alt="Fatima Alayan Banner" />
+<!-- Minimalist Deep Slate Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1E293B&height=170&section=header&text=Fatima%20Alayan&fontSize=44&fontColor=F8FAFC&fontAlignY=44&desc=Data%20Science%20Student%20at%20Lebanese%20University&descAlignY=68&descSize=16&descColor=94A3B8" width="100%" alt="Fatima Alayan Banner" />
 
 <br />
 
-<!-- Clean Monochrome / Earthy Badges -->
+<!-- Clean Monochrome Badges -->
 <a href="https://www.linkedin.com/in/fatimaalayan">
-  <img src="https://img.shields.io/badge/LinkedIn-1B2A22?style=for-the-badge&logo=linkedin&logoColor=F4F1EA" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=F8FAFC" alt="LinkedIn" />
 </a>
 <a href="mailto:alayan.fatimah@gmail.com">
-  <img src="https://img.shields.io/badge/Email-2E4036?style=for-the-badge&logo=gmail&logoColor=F4F1EA" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=F8FAFC" alt="Email" />
 </a>
-<a href="https://datapulse-studio-nu.vercel.app/">
-  <img src="https://img.shields.io/badge/DataPulse_Live_Demo-C65D3B?style=for-the-badge&logo=vercel&logoColor=F4F1EA" alt="DataPulse Live Demo" />
-</a>
-<a href="https://fatimaalayan.github.io/terra-modular">
-  <img src="https://img.shields.io/badge/Terra_Modular_Live-4A5D52?style=for-the-badge&logo=githubpages&logoColor=F4F1EA" alt="Terra Modular Live" />
+<a href="https://github.com/fatimaalayan/Faret-El-Ahwi">
+  <img src="https://img.shields.io/badge/Faret_El_Ahwe-334155?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="Faret El Ahwe" />
 </a>
 
 <br /><br />
@@ -46,23 +43,23 @@ I care about practical utility over building just to build. Every project I work
 
 ## Selected Projects
 
-| Project | Category | Status | Links |
+| Project | Category | Status | Access |
 | :--- | :--- | :--- | :--- |
-| **DataPulse Studio** | Browser-based EDA & ML workspace | Completed *(201 tests)* | [Live Demo](https://datapulse-studio-nu.vercel.app/) · `Private Repo` |
-| **RivalRadar** | Scheduled competitor monitoring app | In Progress *(Pre-Beta)* | `Private Repo` |
-| **Terra Modular** | Static architecture studio website (v1) | Completed | [Live Demo](https://fatimaalayan.github.io/terra-modular) · [Repository](https://github.com/fatimaalayan/terra-modular) |
-| **Faret El Ahwe** | Offline Arabic party game | 2nd Place Winner | [Repository](https://github.com/fatimaalayan/Faret-El-Ahwi) |
-| **Arabic Media Pipeline** | Modular Python Data Science pipeline | In Progress | `Private Repo` |
+| **DataPulse Studio** | Browser-based EDA & ML workspace | Completed *(201 tests)* | Private Repo *(available upon request)* |
+| **RivalRadar** | Scheduled competitor monitoring app | In Progress | Private Repo |
+| **Terra Modular** | Static architecture studio website (v1) | Completed | [Repository](https://github.com/fatimaalayan/terra-modular) |
+| **Faret El Ahwe** | Offline Arabic party game | 2nd Place Winner | [Repository](https://github.com/fatimaalayan/Faret-El-Ahwi) *(Demo available)* |
+| **Arabic Media Pipeline** | Modular Python Data Science pipeline | In Progress *(just started)* | [Repository](https://github.com/fatimaalayan/plds-arabic-media-pipeline) |
 
 <details>
 <summary><b>Read project breakdowns (Architecture, Verification & Tools)</b></summary>
 <br />
 
 * **DataPulse Studio** (`React` · `TypeScript` · `Supabase` · `Qoder`)  
-  Runs locally in the browser with three modules: **Data Hub** (profiling and non-destructive preprocessing), **Auto-EDA** (statistical insights, Freedman–Diaconis histograms, CSV export), and **AutoML** (seeded 80/20 split with train-only preprocessing to prevent data leakage). Includes Explainable AI, a real-time What-If Simulator, a deterministic rule-based Analytics Copilot (no external LLM), and a clearly labeled simulated Model Monitoring demo. Verified with **201 automated logic and data tests**.
+  Completed browser-based workspace with three modules: **Data Hub** (profiling and non-destructive preprocessing), **Auto-EDA** (statistical insights, Freedman–Diaconis histograms, CSV export), and **AutoML** (seeded 80/20 split with train-only preprocessing to prevent data leakage). Includes Explainable AI, a real-time What-If Simulator, a deterministic rule-based Analytics Copilot (no external LLM), and a clearly labeled simulated Model Monitoring demo. Verified with **201 automated logic and data tests**. *(Repository access can be granted upon request for recruiters or reviewers.)*
 
 * **RivalRadar** (`React` · `Node.js` · `Supabase RLS` · `Gemini API` · `GitHub Actions` · `Paddle`)  
-  Tracks competitor websites on a schedule using scraping and hash-based change detection, filters minor visual edits with the Gemini API to summarize meaningful business updates, and integrates row-level security with webhook-based subscription billing.
+  Currently in development. Tracks competitor websites on a schedule using scraping and hash-based change detection, filters minor visual edits with the Gemini API to summarize meaningful business updates, and integrates row-level security with webhook-based subscription billing.
 
 * **Terra Modular (v1)** (`HTML5` · `CSS3`)  
   5-page static website built for **Web Design & Development (`INFOL3410`)** using a custom 12-column float-based grid, sticky navigation, comparison tables, and a consultation form without frameworks. Vanilla JavaScript interactivity is planned for v2.
@@ -71,7 +68,7 @@ I care about practical utility over building just to build. Every project I work
   Offline mobile party game built in 3 days by a 3-person team (**Shu Ya'ni AI?**) during the **ZAKA FUN Challenge** at Beirut Digital District. Features over 60 localized Lebanese prompts and full Arabic RTL support.
 
 * **Arabic Media Pipeline** (`Python` · `OOP / dataclasses` · `Git`)  
-  Ongoing university Data Science pipeline focusing on modular structure, `.env` / `.env.example` secret handling, and username anonymization.
+  Long-term university Data Science pipeline project currently in its early stages, focusing on modular structure, `.env` / `.env.example` secret handling, and username anonymization.
 
 </details>
 
@@ -109,8 +106,8 @@ AI Workflow:  Claude · DeepSeek · Qoder · Google AI Studio · Automated Testi
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2A22,100:2E4036&height=90&section=footer" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1E293B&height=65&section=footer" width="100%" alt="Footer" />
 
-<sub>Open to Data Science, Analytics, and Software internships.</sub>
+<sub>Open to Data Science, Analytics, and Software internships. Private repository access available upon request.</sub>
 
 </div>
