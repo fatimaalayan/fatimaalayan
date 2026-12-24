@@ -27,41 +27,25 @@
 
 ## About
 
-I am pursuing a Bachelor's degree in **Data Science** at the **Lebanese University** (Sep 2025 – Jun 2028), based in Lebanon. I apply my coursework in statistics, mathematics, relational databases, and programming to build practical tools through structured, AI-assisted workflows.
-
-```text
-  01. Validate          02. Plan               03. Build              04. Verify
-  Assess practical      Structure steps and    Generate initial       Trace logic by hand,
-  usefulness before     critique prompts       components using       test edge cases, and
-  starting any build.   with Claude and        Qoder and Google       validate outputs with
-                        DeepSeek.              AI Studio.             automated test suites.
-```
+I am pursuing a Bachelor's degree in **Data Science** at the **Lebanese University** (Sep 2025 – Jun 2028), based in Lebanon. I apply my coursework in statistics, mathematics, relational databases, and programming to build practical tools through structured, AI-assisted workflows—followed by manual logic tracing, edge-case checks, and automated testing.
 
 ---
 
-## Featured Project
+## Projects
 
-### DataPulse Studio — Browser-Based Data Science Workspace
-
-* **Live Demo:** [datapulse-studio-nu.vercel.app](https://datapulse-studio-nu.vercel.app/) &nbsp;|&nbsp; **Source Code:** Private *(available upon request for recruiters)*
-* **Overview:** Runs locally in the browser across **Data Hub**, **Auto-EDA**, and **AutoML Studio** (seeded 80/20 split with train-only preprocessing to prevent data leakage). Includes **Explainable AI**, **Business Impact**, a real-time **What-If Simulator**, a deterministic rule-based **Analytics Copilot**, and a clearly labeled simulated **Model Monitoring** demo. Verified with **201 automated logic and data tests**.
+| Project | Domain | Status | Links |
+| :--- | :--- | :--- | :--- |
+| **DataPulse Studio** | Browser-based EDA & ML workspace | Completed *(201 tests)* | [Live Demo](https://datapulse-studio-nu.vercel.app/) · Private Repo *(upon request)* |
+| **Faret El Ahwe** | Offline Arabic party game | 2nd Place Winner | [Play Demo](https://2cf577fa.pinme.dev/) · [Video](https://drive.google.com/file/d/1MVLl7zwWLX67itrP0k2c1AulfEQchBak/view) · [Repo](https://github.com/fatimaalayan/Faret-El-Ahwi) |
+| **Arabic Media Pipeline** | Modular Python Data Science pipeline | Early Stage | [Repository](https://github.com/fatimaalayan/plds-arabic-media-pipeline) |
+| **RivalRadar** | Scheduled competitor monitoring app | In Progress | Private Repo |
+| **Terra Modular (v1)** | Static website (`INFOL3410`) | Completed | [Repository](https://github.com/fatimaalayan/terra-modular) |
 
 <div align="center">
   <img src="./assets/datapulse-explainable-ai.png" alt="DataPulse Studio Explainable AI" width="88%" />
   <br />
-  <sub><em>Explainable AI module — global feature importance for Logistic Regression (ROC-AUC 0.698).</em></sub>
+  <sub><em>DataPulse Studio — Explainable AI module (global feature importance for Logistic Regression, ROC-AUC 0.698).</em></sub>
 </div>
-
----
-
-## Selected Projects
-
-| Project | Domain | Status | Links |
-| :--- | :--- | :--- | :--- |
-| **Faret El Ahwe** | Offline Arabic party game | 2nd Place Winner | [Play Demo](https://2cf577fa.pinme.dev/) · [Video](https://drive.google.com/file/d/1MVLl7zwWLX67itrP0k2c1AulfEQchBak/view) · [Repo](https://github.com/fatimaalayan/Faret-El-Ahwi) |
-| **Arabic Media Pipeline** | Modular Python Data Science pipeline | Early Stage | [Repository](https://github.com/fatimaalayan/plds-arabic-media-pipeline) |
-| **RivalRadar** | Scheduled competitor monitoring app | In Progress | Private repository |
-| **Terra Modular (v1)** | Static website (`INFOL3410`) | Completed | [Repository](https://github.com/fatimaalayan/terra-modular) |
 
 ---
 
@@ -73,7 +57,7 @@ I am pursuing a Bachelor's degree in **Data Science** at the **Lebanese Universi
 **Academic Focus (Lebanese University):**  
 Statistics 1–3 (Simple & Multiple Linear Regression in R/RStudio) · Linear Algebra · Discrete Mathematics · Calculus · SQL / MySQL · Python · Data Structures & OOP · ML Fundamentals & Data Leakage Prevention.
 
-**Tools:** Python · SQL · R (RStudio) · Java · Git & GitHub · Claude · DeepSeek · Qoder · Google AI Studio.
+**Tools:** Python · SQL · MySQL · R (RStudio) · Java · Git & GitHub · VS Code.
 
 ---
 
