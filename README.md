@@ -52,6 +52,7 @@ Testing:    201 automated logic and data tests
 
 ## Practice & Coursework
 
+* **[stats3-r-practice](https://github.com/fatimaalayan/stats3-r-practice):** R scripts for Statistics 3 coursework and exam prep (Simple and Multiple Linear Regression, ANOVA, hypothesis testing, and confidence intervals).
 * **[python-practice](https://github.com/fatimaalayan/python-practice):** Foundational Python logic problems written by hand without AI shortcuts.
 * **[java-oop-exercises](https://github.com/fatimaalayan/java-oop-exercises):** Java OOP coursework, expanding to include Data Structures.
 
