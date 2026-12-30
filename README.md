@@ -27,9 +27,9 @@ I apply my coursework in statistics, mathematics, relational databases, and prog
 | Project | Domain | Status | Links |
 | :--- | :--- | :--- | :--- |
 | **DataPulse Studio** | Browser-based EDA & ML workspace | v1 live, minor UI fixes *(201 tests)* | [Live Demo](https://datapulse-studio-nu.vercel.app/) · Private Repo *(upon request)* |
-| **Tracera** | CSV root-cause analysis API (FastAPI, Pandas) | Working Backend API | [Repository](https://github.com/fatimaalayan/tracera) |
 | **Arabic Media Pipeline** | Multimodal Python pipeline (Text, Audio, Vision) | Completed *(648 comments, 71.91% CAMeLBERT vs AraBERT agreement)* | [Repository](https://github.com/fatimaalayan/plds-arabic-media-pipeline) |
 | **Faret El Ahwe** | Offline Arabic party game | 2nd Place Winner *(ZAKA FUN Challenge)* | [Play Demo](https://2cf577fa.pinme.dev/) · [Video](https://drive.google.com/file/d/1MVLl7zwWLX67itrP0k2c1AulfEQchBak/view) · [Repo](https://github.com/fatimaalayan/Faret-El-Ahwi) |
+| **Tracera** | CSV root-cause analysis API (FastAPI, Pandas, Gemini fallback) | First Experiment / Backend Prototype | [Repository](https://github.com/fatimaalayan/tracera) |
 | **NoiseGate** | Competitor monitoring pipeline (TypeScript/Node.js, GitHub Actions, Supabase, Gemini 2.5 Flash) | In Progress *(prototype, 233 mocked tests)* | Private Repo |
 
 ### DataPulse Studio: Architecture Snapshot
